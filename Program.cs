@@ -14,7 +14,10 @@ namespace dotnetassignments
             HashtableDemo.Run();
             SortedListDemo.Run();
             BitArrayDemo.Run();
-
+            JaggedArrayDemo.Run();
+            MultiDimensionalArrayDemo.Run();
+            DelegateDemo.Run();
+            EventDemo.Run();
             Console.ReadLine();
         }
     }
